@@ -20,11 +20,10 @@
 <meta property="og:image:alt" content="Logo da Confeitaria Via Sabor ao lado de um bolo com calda de chocolate, morangos e uvas">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="assets/icone.svg" type="image/svg+xml">
-<link rel="preload" href="assets/fonts/instrument-serif.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="assets/fonts/instrument-serif-italico.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/fraunces-soft.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/figtree.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="assets/img/bolo-calda-frutas-capa-900.webp" as="image" imagesrcset="assets/img/bolo-calda-frutas-capa-480.webp 480w, assets/img/bolo-calda-frutas-capa-900.webp 900w, assets/img/bolo-calda-frutas-capa-1172.webp 1172w" imagesizes="(min-width: 900px) 55vw, 100vw" fetchpriority="high">
-<link rel="stylesheet" href="styles.css?v=15">
+<link rel="preload" href="assets/img/bolo-calda-frutas-capa-900.webp" as="image" imagesrcset="assets/img/bolo-calda-frutas-capa-480.webp 480w, assets/img/bolo-calda-frutas-capa-900.webp 900w, assets/img/bolo-calda-frutas-capa-1172.webp 1172w" imagesizes="(min-width: 901px) 50vw, 100vw" fetchpriority="high">
+<link rel="stylesheet" href="styles.css?v=17">
 <!-- Dados estruturados: só fatos confirmados (ver README). Sem preço, priceRange ou nota de avaliação.
      O FAQPage repete palavra por palavra a seção #duvidas: mudou lá, mude aqui (o teste confere). -->
 <script type="application/ld+json">
@@ -139,15 +138,20 @@
 <body>
 <a class="pular" href="#conteudo">Pular para o conteúdo</a>
 
-<!-- Caminho do texto em círculo do selo -->
+<!-- Ícones e caminho do texto em círculo do selo -->
 <svg width="0" height="0" aria-hidden="true" style="position:absolute">
-  <defs><path id="circulo" d="M50 50 m-37 0 a37 37 0 1 1 74 0 a37 37 0 1 1 -74 0"/></defs>
+  <defs>
+    <path id="circulo" d="M50 50 m-37 0 a37 37 0 1 1 74 0 a37 37 0 1 1 -74 0"/>
+    <symbol id="i-conversa" viewBox="0 0 24 24"><path d="M4 6.5A2.5 2.5 0 0 1 6.5 4h11A2.5 2.5 0 0 1 20 6.5v7.5a2.5 2.5 0 0 1-2.5 2.5H10.2l-4 3.4c-.55.47-1.2.1-1.2-.6V16.4A2.5 2.5 0 0 1 4 14z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></symbol>
+    <symbol id="i-seta" viewBox="0 0 24 24"><path d="M9.5 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-ok" viewBox="0 0 24 24"><path d="M5 12.5l4.3 4.3L19 7.2" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  </defs>
 </svg>
 
-<p class="barra-info">
-  <span>Encomendas somente pelo WhatsApp: <a data-whatsapp href="https://wa.me/5535984021792" target="_blank" rel="noopener">(35) 98402-1792</a></span>
-  <span>Seg a sex, 8h às 18h30 · Sáb, 8h às 17h30 · Dom, fechado</span>
-</p>
+<div class="barra-info">
+  <p>Encomendas somente pelo WhatsApp: <a data-whatsapp href="https://wa.me/5535984021792" target="_blank" rel="noopener">(35) 98402-1792</a></p>
+  <p class="barra-horario"><span>Seg a sex, 8h às 18h30</span> <span>Sáb, 8h às 17h30</span> <span>Dom, fechado</span></p>
+</div>
 
 <header class="topo">
   <a class="marca" href="#inicio">
@@ -164,26 +168,35 @@
     <a href="#sobre">A confeitaria</a>
     <a href="#contato">Contato</a>
   </nav>
-  <a class="botao botao-pequeno topo-encomendar" data-whatsapp href="https://wa.me/5535984021792" target="_blank" rel="noopener"><span class="topo-longo">Encomendar no </span>WhatsApp</a>
+  <a class="botao botao-pequeno topo-encomendar" data-whatsapp href="https://wa.me/5535984021792" target="_blank" rel="noopener"><svg class="icone" aria-hidden="true"><use href="#i-conversa"/></svg><span><span class="topo-longo">Encomendar no </span>WhatsApp</span></a>
 </header>
 
 <main id="conteudo">
   <section id="inicio" class="abertura">
     <div class="abertura-texto">
-      <p class="kicker">Centro de Alpinópolis–MG · Produção própria</p>
-      <h1>Bolos, doces, salgados e tortas <em>sob encomenda</em> em Alpinópolis</h1>
+      <p class="kicker">Produção própria no Centro de Alpinópolis–MG</p>
+      <h1>Bolos, doces, salgados e tortas sob encomenda em Alpinópolis</h1>
       <p class="apoio">Para aniversários, reuniões de família ou para o dia a dia. Veja as fotos do que fazemos na Confeitaria Via Sabor e combine seu pedido direto pelo WhatsApp.</p>
       <div class="acoes">
-        <a class="botao" data-whatsapp href="https://wa.me/5535984021792" target="_blank" rel="noopener">Fazer encomenda pelo WhatsApp</a>
-        <p class="acoes-nota">Encomendas feitas somente pelo WhatsApp · <span>Atendimento de segunda a sábado</span></p>
-        <a class="link-seta" href="#produtos">Ver fotos e sabores <span aria-hidden="true">↓</span></a>
+        <span class="cta-anotado">
+          <a class="botao botao-grande" data-whatsapp href="https://wa.me/5535984021792" target="_blank" rel="noopener"><svg class="icone" aria-hidden="true"><use href="#i-conversa"/></svg>Fazer encomenda pelo WhatsApp</a>
+          <span class="anotacao anotacao-topo" aria-hidden="true">é só chamar!<svg class="seta-mao" viewBox="0 0 120 64"><path class="seta-traco" d="M110 6c-10 26-40 44-88 46"/><path class="seta-ponta" d="M34 40l-13 12 15 8"/></svg></span>
+        </span>
+        <a class="link-claro" href="#sabores">Ver fotos e sabores</a>
       </div>
+      <ul class="provas">
+        <li><svg class="icone" aria-hidden="true"><use href="#i-ok"/></svg>Fotos reais do que sai da nossa cozinha</li>
+        <li><svg class="icone" aria-hidden="true"><use href="#i-ok"/></svg>Tudo no mesmo pedido: bolo, doces, salgados e tortas</li>
+        <li><svg class="icone" aria-hidden="true"><use href="#i-ok"/></svg>Loja física no Centro de Alpinópolis–MG</li>
+      </ul>
     </div>
     <figure class="abertura-foto">
-      <img src="assets/img/bolo-calda-frutas-capa-900.webp"
-           srcset="assets/img/bolo-calda-frutas-capa-480.webp 480w, assets/img/bolo-calda-frutas-capa-900.webp 900w, assets/img/bolo-calda-frutas-capa-1172.webp 1172w"
-           sizes="(min-width: 900px) 55vw, 100vw" width="1172" height="1342" fetchpriority="high"
-           alt="Bolo recheado com calda de chocolate escorrendo, morangos e uvas no topo">
+      <div class="abertura-img">
+        <img src="assets/img/bolo-calda-frutas-capa-900.webp"
+             srcset="assets/img/bolo-calda-frutas-capa-480.webp 480w, assets/img/bolo-calda-frutas-capa-900.webp 900w, assets/img/bolo-calda-frutas-capa-1172.webp 1172w"
+             sizes="(min-width: 901px) 50vw, 100vw" width="1172" height="1342" fetchpriority="high"
+             alt="Bolo recheado com calda de chocolate escorrendo, morangos e uvas no topo">
+      </div>
       <svg class="selo" viewBox="0 0 100 100" aria-hidden="true">
         <circle cx="50" cy="50" r="48"/>
         <circle class="selo-aro" cx="50" cy="50" r="44.5"/>
@@ -191,43 +204,81 @@
         <path class="selo-coracao" d="M50 61s-12-7.5-12-15a6.5 6.5 0 0 1 12-3.4A6.5 6.5 0 0 1 62 46c0 7.5-12 15-12 15z"/>
       </svg>
     </figure>
+    <!-- Calda de chocolate escorrendo sobre a próxima seção (só decoração) -->
+    <svg class="calda" viewBox="0 0 1440 140" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path d="M0 0H1440V24C1441.5 24 1441.8 24 1443.2 24Q1434.1 24 1434.1 33.1C1434.1 43.9 1437.0 45.3 1437.0 57.0A13 13 0 0 1 1411.0 57.0C1411.0 45.3 1413.9 43.9 1413.9 33.1Q1413.9 24 1404.8 24C1393.5 24 1391.0 21 1379.8 21Q1371.8 21 1371.8 29.0C1371.8 35.3 1374.0 34.0 1374.0 43.0A10 10 0 0 1 1354.0 43.0C1354.0 34.0 1356.2 35.3 1356.2 29.0Q1356.2 21 1348.2 21C1338.9 21 1336.9 28 1327.6 28Q1313.6 28 1313.6 42.0C1313.6 58.2 1318.0 60.0 1318.0 78.0A20 20 0 0 1 1278.0 78.0C1278.0 60.0 1282.4 58.2 1282.4 42.0Q1282.4 28 1268.4 28C1256.2 28 1253.5 23 1241.2 23Q1232.1 23 1232.1 32.1C1232.1 42.0 1235.0 42.3 1235.0 54.0A13 13 0 0 1 1209.0 54.0C1209.0 42.3 1211.9 42.0 1211.9 32.1Q1211.9 23 1202.8 23C1193.9 23 1191.9 30 1183.0 30Q1165.5 30 1165.5 47.5C1165.5 72.5 1171.0 80.5 1171.0 103.0A25 25 0 0 1 1121.0 103.0C1121.0 80.5 1126.5 72.5 1126.5 47.5Q1126.5 30 1109.0 30C1098.2 30 1095.8 20 1085.0 20Q1077.0 20 1077.0 28.0C1077.0 33.9 1079.0 32.9 1079.0 41.0A9 9 0 0 1 1061.0 41.0C1061.0 32.9 1063.0 33.9 1063.0 28.0Q1063.0 20 1055.0 20C1045.6 20 1043.5 27 1034.1 27Q1020.8 27 1020.8 40.3C1020.8 56.4 1025.0 58.9 1025.0 76.0A19 19 0 0 1 987.0 76.0C987.0 58.9 991.2 56.4 991.2 40.3Q991.2 27 977.9 27C967.9 27 965.7 23 955.8 23Q947.4 23 947.4 31.4C947.4 41.1 950.0 42.2 950.0 53.0A12 12 0 0 1 926.0 53.0C926.0 42.2 928.6 41.1 928.6 31.4Q928.6 23 920.2 23C910.4 23 908.3 30 898.5 30Q880.3 30 880.3 48.2C880.3 69.7 886.0 72.6 886.0 96.0A26 26 0 0 1 834.0 96.0C834.0 72.6 839.7 69.7 839.7 48.2Q839.7 30 821.5 30C812.3 30 810.2 20 801.0 20Q793.0 20 793.0 28.0C793.0 33.0 795.0 30.9 795.0 39.0A9 9 0 0 1 777.0 39.0C777.0 30.9 779.0 33.0 779.0 28.0Q779.0 20 771.0 20C758.2 20 755.4 27 742.6 27Q730.0 27 730.0 39.6C730.0 55.5 734.0 58.8 734.0 75.0A18 18 0 0 1 698.0 75.0C698.0 58.8 702.0 55.5 702.0 39.6Q702.0 27 689.4 27C675.8 27 672.8 24 659.2 24Q650.1 24 650.1 33.1C650.1 43.0 653.0 43.3 653.0 55.0A13 13 0 0 1 627.0 55.0C627.0 43.3 629.9 43.0 629.9 33.1Q629.9 24 620.8 24C611.0 24 608.8 30 599.0 30Q581.5 30 581.5 47.5C581.5 75.2 587.0 86.5 587.0 109.0A25 25 0 0 1 537.0 109.0C537.0 86.5 542.5 75.2 542.5 47.5Q542.5 30 525.0 30C512.8 30 510.0 19 497.8 19Q489.8 19 489.8 27.0C489.8 32.4 492.0 30.0 492.0 39.0A10 10 0 0 1 472.0 39.0C472.0 30.0 474.2 32.4 474.2 27.0Q474.2 19 466.2 19C455.4 19 453.0 26 442.1 26Q428.8 26 428.8 39.3C428.8 52.7 433.0 51.9 433.0 69.0A19 19 0 0 1 395.0 69.0C395.0 51.9 399.2 52.7 399.2 39.3Q399.2 26 385.9 26C371.4 26 368.2 22 353.8 22Q345.4 22 345.4 30.4C345.4 39.2 348.0 39.2 348.0 50.0A12 12 0 0 1 324.0 50.0C324.0 39.2 326.6 39.2 326.6 30.4Q326.6 22 318.2 22C308.4 22 306.3 30 296.5 30Q278.3 30 278.3 48.2C278.3 72.4 284.0 78.6 284.0 102.0A26 26 0 0 1 232.0 102.0C232.0 78.6 237.7 72.4 237.7 48.2Q237.7 30 219.5 30C207.6 30 204.9 20 193.0 20Q185.0 20 185.0 28.0C185.0 33.0 187.0 30.9 187.0 39.0A9 9 0 0 1 169.0 39.0C169.0 30.9 171.0 33.0 171.0 28.0Q171.0 20 163.0 20C154.7 20 152.8 28 144.6 28Q129.2 28 129.2 43.4C129.2 59.9 134.0 60.2 134.0 80.0A22 22 0 0 1 90.0 80.0C90.0 60.2 94.8 59.9 94.8 43.4Q94.8 28 79.4 28C65.8 28 62.8 22 49.2 22Q40.1 22 40.1 31.1C40.1 41.0 43.0 41.3 43.0 53.0A13 13 0 0 1 17.0 53.0C17.0 41.3 19.9 41.0 19.9 31.1Q19.9 22 10.8 22C5.9 22 4.8 22 0 22Z"/></svg>
   </section>
 
-  <ul class="provas">
-    <li><span aria-hidden="true">✓</span> Fotos reais do que sai da nossa cozinha</li>
-    <li><span aria-hidden="true">✓</span> Tudo no mesmo pedido: bolo, doces, salgados e tortas</li>
-    <li><span aria-hidden="true">✓</span> Loja física no Centro de Alpinópolis–MG</li>
-  </ul>
-
-  <section class="secao categorias" aria-labelledby="categorias-titulo">
-    <div class="secao-cabeca" data-revelar>
-      <div>
-        <h2 id="categorias-titulo">Escolha o que você <em>precisa hoje</em></h2>
+  <!-- Sabores: fotos sobre a mesa. Passar o mouse (ou tocar) numa foto troca o nome grande e o botão do WhatsApp,
+       que já abre com a mensagem pronta daquele produto. Sem JavaScript, o botão abre uma mensagem geral. -->
+  <section id="sabores" class="mesa" aria-labelledby="mesa-titulo">
+    <h2 id="mesa-titulo" class="mesa-titulo">O que vai ser hoje?</h2>
+    <div class="mesa-info">
+      <p class="mesa-nome" aria-live="polite">Bolos decorados</p>
+      <p class="mesa-desc">Para aniversários, chás e datas especiais.</p>
+      <div class="mesa-acoes">
+        <a class="botao botao-escuro botao-grande mesa-pedir" data-whatsapp data-msg="Olá, vi no site da Confeitaria Via Sabor e gostaria de encomendar um bolo decorado.&#10;Recheio:&#10;Data:&#10;Quantidade de pessoas:" href="https://wa.me/5535984021792" target="_blank" rel="noopener"><svg class="icone" aria-hidden="true"><use href="#i-conversa"/></svg><span><span class="mesa-cta">Pedir bolo decorado</span> no WhatsApp</span></a>
+        <a class="link-escuro mesa-galeria" href="#produtos" data-filtro="bolos">Ver fotos de bolos</a>
       </div>
-      <p>Para montar a mesa da festa ou levar para casa. Toque em uma categoria para ver as fotos.</p>
     </div>
-    <ul class="cat-lista">
-      <li data-revelar><a class="cat" href="#produtos" data-filtro="bolos">
-        <img src="assets/img/bolo-dourado-480.webp" srcset="assets/img/bolo-dourado-480.webp 480w, assets/img/bolo-dourado-900.webp 900w" sizes="(min-width: 900px) 25vw, 50vw" width="900" height="900" alt="" loading="lazy">
-        <span class="cat-texto"><span class="cat-nome">Bolos decorados</span><span class="cat-desc">Aniversários, chás e datas especiais</span><span class="cat-mais">Ver fotos <span aria-hidden="true">→</span></span></span></a></li>
-      <li data-revelar><a class="cat" href="#produtos" data-filtro="docinhos">
-        <img src="assets/img/brigadeiros-caixas-480.webp" srcset="assets/img/brigadeiros-caixas-480.webp 480w, assets/img/brigadeiros-caixas-720.webp 720w" sizes="(min-width: 900px) 25vw, 50vw" width="720" height="1280" alt="" loading="lazy">
-        <span class="cat-texto"><span class="cat-nome">Doces e bombons</span><span class="cat-desc">Docinhos de festa, bombons e sobremesas</span><span class="cat-mais">Ver fotos <span aria-hidden="true">→</span></span></span></a></li>
-      <li data-revelar><a class="cat" href="#produtos" data-filtro="salgados">
-        <img src="assets/img/salgados-pasteis-coxinhas-quibes-480.webp" srcset="assets/img/salgados-pasteis-coxinhas-quibes-480.webp 480w, assets/img/salgados-pasteis-coxinhas-quibes-720.webp 720w" sizes="(min-width: 900px) 25vw, 50vw" width="720" height="1280" alt="" loading="lazy">
-        <span class="cat-texto"><span class="cat-nome">Salgados</span><span class="cat-desc">Fritos, assados e minipizzas</span><span class="cat-mais">Ver fotos <span aria-hidden="true">→</span></span></span></a></li>
-      <li data-revelar><a class="cat" href="#produtos" data-filtro="tortas">
-        <!-- Única foto de torta: aparece aqui e também na galeria (filtro Tortas). -->
-        <img data-tambem-na-galeria src="assets/img/torta-frango-480.webp" srcset="assets/img/torta-frango-480.webp 480w, assets/img/torta-frango-728.webp 728w" sizes="(min-width: 900px) 25vw, 50vw" width="728" height="910" alt="" loading="lazy">
-        <span class="cat-texto"><span class="cat-nome">Tortas salgadas</span><span class="cat-desc">Como a nossa torta de frango, querida na cidade</span><span class="cat-mais">Ver fotos <span aria-hidden="true">→</span></span></span></a></li>
+    <p class="mesa-dica anotacao" aria-hidden="true">
+      <span class="dica-mouse">passe o mouse nas fotos</span><span class="dica-toque">toque numa foto</span>
+      <svg class="seta-mao" viewBox="0 0 120 64"><path class="seta-traco" d="M110 6c-10 26-40 44-88 46"/><path class="seta-ponta" d="M34 40l-13 12 15 8"/></svg>
+    </p>
+    <ul class="mesa-fotos" aria-label="Escolha um produto">
+      <li class="mesa-item mesa-esquerda" style="--x:3%;--y:7%;--w:220;--r:-7deg;--v:1">
+        <button class="mesa-foto" type="button" aria-pressed="true"
+                data-nome="Bolos decorados" data-desc="Para aniversários, chás e datas especiais." data-cta="Pedir bolo decorado" data-galeria="bolos" data-galeria-link="Ver fotos de bolos"
+                data-msg="Olá, vi no site da Confeitaria Via Sabor e gostaria de encomendar um bolo decorado.&#10;Recheio:&#10;Data:&#10;Quantidade de pessoas:">
+          <img src="assets/img/bolo-dourado-480.webp" srcset="assets/img/bolo-dourado-480.webp 480w, assets/img/bolo-dourado-900.webp 900w"
+               sizes="(min-width: 900px) 220px, 34vw" width="900" height="900" alt="Bolos decorados" loading="lazy">
+        </button>
+      </li>
+      <li class="mesa-item mesa-esquerda" style="--x:15%;--y:45%;--w:190;--r:5deg;--v:.55">
+        <button class="mesa-foto" type="button" aria-pressed="false"
+                data-nome="Docinhos de festa" data-desc="Beijinho, brigadeiro, Leite Ninho, 2 em 1 e olho de sogra." data-cta="Pedir docinhos" data-galeria="docinhos" data-galeria-link="Ver fotos de doces"
+                data-msg="Olá, vi no site da Confeitaria Via Sabor e gostaria de encomendar docinhos de festa.&#10;Sabores:&#10;Data:&#10;Quantidade:">
+          <img src="assets/img/brigadeiros-caixas-480.webp" srcset="assets/img/brigadeiros-caixas-480.webp 480w, assets/img/brigadeiros-caixas-720.webp 720w"
+               sizes="(min-width: 900px) 220px, 34vw" width="720" height="1280" alt="Docinhos de festa" loading="lazy">
+        </button>
+      </li>
+      <li class="mesa-item mesa-esquerda" style="--x:1.5%;--y:66%;--w:172;--r:-4deg;--v:.85">
+        <button class="mesa-foto" type="button" aria-pressed="false"
+                data-nome="Bombons" data-desc="Nozes, Prestígio, Leite Ninho, abacaxi e trufados de chocolate e de maracujá." data-cta="Pedir bombons" data-galeria="docinhos" data-galeria-link="Ver fotos de doces"
+                data-msg="Olá, vi no site da Confeitaria Via Sabor e gostaria de encomendar bombons.&#10;Sabores:&#10;Data:&#10;Quantidade:">
+          <img src="assets/img/bombons-nozes-azul-480.webp" srcset="assets/img/bombons-nozes-azul-480.webp 480w, assets/img/bombons-nozes-azul-900.webp 900w"
+               sizes="(min-width: 900px) 220px, 34vw" width="900" height="900" alt="Bombons" loading="lazy">
+        </button>
+      </li>
+      <li class="mesa-item mesa-direita" style="--x:3%;--y:5%;--w:208;--r:6deg;--v:.8">
+        <button class="mesa-foto" type="button" aria-pressed="false"
+                data-nome="Bolo de raspas e morangos" data-desc="Cobertura de raspas de chocolate, com morangos inteiros." data-cta="Pedir este bolo" data-galeria="bolos" data-galeria-link="Ver fotos de bolos"
+                data-msg="Olá, vi no site da Confeitaria Via Sabor e gostaria de encomendar um bolo com raspas de chocolate e morangos.&#10;Recheio:&#10;Data:&#10;Quantidade de pessoas:">
+          <img src="assets/img/bolo-chocolate-morangos-480.webp" srcset="assets/img/bolo-chocolate-morangos-480.webp 480w, assets/img/bolo-chocolate-morangos-900.webp 900w"
+               sizes="(min-width: 900px) 220px, 34vw" width="900" height="1600" alt="Bolo de raspas e morangos" loading="lazy">
+        </button>
+      </li>
+      <li class="mesa-item mesa-direita" style="--x:16%;--y:43%;--w:190;--r:-6deg;--v:1.1">
+        <button class="mesa-foto" type="button" aria-pressed="false"
+                data-nome="Salgados" data-desc="Coxinha, quibe, pastéis, esfirras, empadas e minipizzas." data-cta="Pedir salgados" data-galeria="salgados" data-galeria-link="Ver fotos de salgados"
+                data-msg="Olá, vi no site da Confeitaria Via Sabor e gostaria de encomendar salgados.&#10;Sabores:&#10;Data:&#10;Quantidade:">
+          <img src="assets/img/salgados-pasteis-coxinhas-quibes-480.webp" srcset="assets/img/salgados-pasteis-coxinhas-quibes-480.webp 480w, assets/img/salgados-pasteis-coxinhas-quibes-720.webp 720w"
+               sizes="(min-width: 900px) 220px, 34vw" width="720" height="1280" alt="Salgados" loading="lazy">
+        </button>
+      </li>
+      <li class="mesa-item mesa-direita" style="--x:2%;--y:65%;--w:180;--r:8deg;--v:.7">
+        <button class="mesa-foto" type="button" aria-pressed="false"
+                data-nome="Torta de frango" data-desc="A mais conhecida da Via Sabor, para o dia a dia ou para receber a família." data-cta="Pedir torta de frango" data-galeria="tortas" data-galeria-link="Ver foto da torta"
+                data-msg="Olá, vi no site da Confeitaria Via Sabor e gostaria de encomendar a torta de frango.&#10;Data:&#10;Tamanho ou quantidade de pessoas:">
+          <img data-tambem-na-galeria src="assets/img/torta-frango-480.webp" srcset="assets/img/torta-frango-480.webp 480w, assets/img/torta-frango-728.webp 728w"
+               sizes="(min-width: 900px) 220px, 34vw" width="728" height="910" alt="Torta de frango" loading="lazy">
+        </button>
+      </li>
     </ul>
   </section>
 
   <section id="produtos" class="secao produtos" aria-labelledby="produtos-titulo">
-    <div class="secao-cabeca" data-revelar>
-      <div>
-        <h2 id="produtos-titulo">Pedidos reais feitos na <em>Via Sabor</em></h2>
-      </div>
+    <div class="secao-cabeca">
+      <h2 id="produtos-titulo">Pedidos reais feitos na Via Sabor</h2>
       <p>Tudo o que aparece aqui foi produzido na nossa confeitaria. Toque em qualquer foto para ampliar e pedir algo parecido no WhatsApp.</p>
     </div>
     <div class="filtros" role="group" aria-label="Filtrar fotos por categoria"></div>
@@ -237,111 +288,165 @@
     <noscript><p>Veja mais fotos no <a href="https://www.instagram.com/confeitariaviasaboralp/">Instagram @confeitariaviasaboralp</a>.</p></noscript>
   </section>
 
-  <section id="cardapio" class="secao sabores" aria-labelledby="cardapio-titulo">
-    <div class="secao-cabeca" data-revelar>
-      <div>
-        <h2 id="cardapio-titulo">Sabores e opções do <em>cardápio</em></h2>
-      </div>
-      <p>Escolha seus sabores preferidos e chame no WhatsApp para consultar valores, tamanhos e disponibilidade para a sua data. Atualizado em novembro de 2026.</p>
+  <!-- Faixa dourada entre a galeria e o cardápio (só decoração; o texto se repete para rolar sem emenda) -->
+  <div class="fita" aria-hidden="true">
+    <div class="fita-trilho">
+      <span>Bolos decorados</span><span>Doces e bombons</span><span>Salgados</span><span>Tortas</span><span>Sob encomenda em Alpinópolis</span>
+      <span>Bolos decorados</span><span>Doces e bombons</span><span>Salgados</span><span>Tortas</span><span>Sob encomenda em Alpinópolis</span>
     </div>
-    <div class="sabores-grade">
-      <article class="sabores-grupo" data-revelar>
-        <h3>Bolos</h3>
-        <h4>Recheios</h4>
-        <ul>
-          <li>Ninho com morango</li><li>Creme com morango</li><li>Creme com Sonho de Valsa</li><li>Creme com abacaxi</li>
-          <li>Brigadeiro</li><li>Prestígio</li><li>Ninho com brigadeiro</li>
-        </ul>
-        <p class="sabores-nota">O bolo redondo pode levar 2 recheios.</p>
-        <h4>Coberturas</h4>
-        <ul><li>Chantilly</li><li>Raspas de chocolate</li></ul>
-        <a class="botao botao-contorno-escuro" data-whatsapp data-msg="Olá, vi o cardápio no site da Confeitaria Via Sabor e gostaria de encomendar um bolo.&#10;Recheio:&#10;Cobertura:&#10;Data:&#10;Quantidade de pessoas:" href="https://wa.me/5535984021792" target="_blank" rel="noopener">Encomendar bolo</a>
-      </article>
-      <article class="sabores-grupo" data-revelar>
-        <h3>Doces</h3>
-        <h4>Docinhos</h4>
-        <!-- TODO: confirmar nome do 5º docinho (o cardápio só dizia "Docinho"; saiu do site até a confeitaria confirmar). -->
-        <ul><li>Beijinho</li><li>Brigadeiro</li><li>Leite Ninho</li><li>2 em 1</li><li>Olho de sogra</li></ul>
-        <h4>Bombons</h4>
-        <ul><li>Nozes</li><li>Brigadeiro</li><li>Prestígio</li><li>Leite Ninho</li><li>Abacaxi</li><li>Trufado de chocolate</li><li>Trufado de maracujá</li></ul>
-        <a class="botao botao-contorno-escuro" data-whatsapp data-msg="Olá, vi o cardápio no site da Confeitaria Via Sabor e gostaria de encomendar doces.&#10;Sabores:&#10;Data:&#10;Quantidade:" href="https://wa.me/5535984021792" target="_blank" rel="noopener">Encomendar doces</a>
-      </article>
-      <article class="sabores-grupo" data-revelar>
-        <h3>Salgados</h3>
-        <h4>Fritos</h4>
-        <ul>
-          <li>Coxinha</li><li>Quibe</li><li>Bolinha de queijo</li><li>Rissole de creme de milho</li><li>Rissole de presunto e muçarela</li>
-          <li>Pastel frito de carne</li><li>Pastel frito de frango</li>
-        </ul>
-        <h4>Assados</h4>
-        <ul>
-          <li>Pastel de frango com creme de palmito</li><li>Esfirra de frango</li><li>Esfirra de carne</li><li>Empada de frango</li><li>Empada de palmito</li>
-          <li>Enroladinho de salsicha</li><li>Enroladinho de queijo</li><li>Folhado de abacaxi e presunto</li><li>Folhado de maçã com ricota</li>
-        </ul>
-        <h4>Minipizzas</h4>
-        <ul><li>Presunto e muçarela</li><li>Queijo com tomate</li></ul>
-        <a class="botao botao-contorno-escuro" data-whatsapp data-msg="Olá, vi o cardápio no site da Confeitaria Via Sabor e gostaria de encomendar salgados.&#10;Sabores:&#10;Data:&#10;Quantidade:" href="https://wa.me/5535984021792" target="_blank" rel="noopener">Encomendar salgados</a>
-      </article>
-      <article class="sabores-grupo sabores-tortas" data-revelar>
-        <h3>Tortas</h3>
-        <p>Torta de frango — a mais conhecida da Via Sabor — e outras tortas salgadas sob encomenda, para o dia a dia ou para receber a família. Tamanhos e disponibilidade combinados no WhatsApp.</p>
-        <a class="botao botao-contorno-escuro" data-whatsapp data-msg="Olá, vi o site da Confeitaria Via Sabor e gostaria de saber sobre as tortas.&#10;Torta:&#10;Data:&#10;Quantidade de pessoas:" href="https://wa.me/5535984021792" target="_blank" rel="noopener">Consultar tortas no WhatsApp</a>
-      </article>
+  </div>
+
+  <section id="cardapio" class="cardapio-secao" aria-labelledby="cardapio-titulo">
+    <!-- Foto de fundo do cabeçalho do cardápio: as bordas se dissolvem no chocolate (CSS). -->
+    <div class="cardapio-foto" aria-hidden="true">
+      <img src="assets/img/bolo-raspas-chocolate-morangos-900.webp"
+           srcset="assets/img/bolo-raspas-chocolate-morangos-480.webp 480w, assets/img/bolo-raspas-chocolate-morangos-900.webp 900w"
+           sizes="(min-width: 861px) 56vw, 100vw" width="900" height="1015" alt="" loading="lazy">
+    </div>
+    <div class="cardapio-quadro">
+      <div class="secao-cabeca">
+        <h2 id="cardapio-titulo">Sabores e opções do cardápio</h2>
+        <p>Escolha seus sabores preferidos e chame no WhatsApp para consultar valores, tamanhos e disponibilidade para a sua data. Atualizado em novembro de 2026.</p>
+      </div>
+      <!-- As abas são montadas pelo app.js a partir dos títulos abaixo; sem JavaScript, tudo aparece aberto. -->
+      <div class="abas" role="tablist" aria-label="Partes do cardápio" hidden></div>
+      <div class="sabores-grade">
+        <article class="sabores-grupo" id="sabores-bolos">
+          <div class="sabores-intro">
+            <h3>Bolos</h3>
+            <p>Aniversários, chás e datas especiais.</p>
+            <p class="sabores-nota">O bolo redondo pode levar 2 recheios.</p>
+            <a class="botao" data-whatsapp data-msg="Olá, vi o cardápio no site da Confeitaria Via Sabor e gostaria de encomendar um bolo.&#10;Recheio:&#10;Cobertura:&#10;Data:&#10;Quantidade de pessoas:" href="https://wa.me/5535984021792" target="_blank" rel="noopener">Encomendar bolo</a>
+          </div>
+          <div class="sabores-listas">
+            <div class="sabores-lista">
+              <h4>Recheios</h4>
+              <ul>
+                <li>Ninho com morango</li><li>Creme com morango</li><li>Creme com Sonho de Valsa</li><li>Creme com abacaxi</li>
+                <li>Brigadeiro</li><li>Prestígio</li><li>Ninho com brigadeiro</li>
+              </ul>
+            </div>
+            <div class="sabores-lista">
+              <h4>Coberturas</h4>
+              <ul><li>Chantilly</li><li>Raspas de chocolate</li></ul>
+            </div>
+          </div>
+        </article>
+        <article class="sabores-grupo" id="sabores-doces">
+          <div class="sabores-intro">
+            <h3>Doces</h3>
+            <p>Docinhos de festa, bombons e sobremesas.</p>
+            <a class="botao" data-whatsapp data-msg="Olá, vi o cardápio no site da Confeitaria Via Sabor e gostaria de encomendar doces.&#10;Sabores:&#10;Data:&#10;Quantidade:" href="https://wa.me/5535984021792" target="_blank" rel="noopener">Encomendar doces</a>
+          </div>
+          <div class="sabores-listas">
+            <div class="sabores-lista">
+              <h4>Docinhos</h4>
+              <!-- TODO: confirmar nome do 5º docinho (o cardápio só dizia "Docinho"; saiu do site até a confeitaria confirmar). -->
+              <ul><li>Beijinho</li><li>Brigadeiro</li><li>Leite Ninho</li><li>2 em 1</li><li>Olho de sogra</li></ul>
+            </div>
+            <div class="sabores-lista">
+              <h4>Bombons</h4>
+              <ul><li>Nozes</li><li>Brigadeiro</li><li>Prestígio</li><li>Leite Ninho</li><li>Abacaxi</li><li>Trufado de chocolate</li><li>Trufado de maracujá</li></ul>
+            </div>
+          </div>
+        </article>
+        <article class="sabores-grupo" id="sabores-salgados">
+          <div class="sabores-intro">
+            <h3>Salgados</h3>
+            <p>Fritos, assados e minipizzas.</p>
+            <a class="botao" data-whatsapp data-msg="Olá, vi o cardápio no site da Confeitaria Via Sabor e gostaria de encomendar salgados.&#10;Sabores:&#10;Data:&#10;Quantidade:" href="https://wa.me/5535984021792" target="_blank" rel="noopener">Encomendar salgados</a>
+          </div>
+          <div class="sabores-listas sabores-listas-tres">
+            <div class="sabores-lista">
+              <h4>Fritos</h4>
+              <ul>
+                <li>Coxinha</li><li>Quibe</li><li>Bolinha de queijo</li><li>Rissole de creme de milho</li><li>Rissole de presunto e muçarela</li>
+                <li>Pastel frito de carne</li><li>Pastel frito de frango</li>
+              </ul>
+            </div>
+            <div class="sabores-lista">
+              <h4>Assados</h4>
+              <ul>
+                <li>Pastel de frango com creme de palmito</li><li>Esfirra de frango</li><li>Esfirra de carne</li><li>Empada de frango</li><li>Empada de palmito</li>
+                <li>Enroladinho de salsicha</li><li>Enroladinho de queijo</li><li>Folhado de abacaxi e presunto</li><li>Folhado de maçã com ricota</li>
+              </ul>
+            </div>
+            <div class="sabores-lista">
+              <h4>Minipizzas</h4>
+              <ul><li>Presunto e muçarela</li><li>Queijo com tomate</li></ul>
+            </div>
+          </div>
+        </article>
+        <article class="sabores-grupo sabores-tortas" id="sabores-tortas">
+          <div class="sabores-intro">
+            <h3>Tortas</h3>
+            <p>Como a nossa torta de frango, querida na cidade.</p>
+            <a class="botao" data-whatsapp data-msg="Olá, vi o site da Confeitaria Via Sabor e gostaria de saber sobre as tortas.&#10;Torta:&#10;Data:&#10;Quantidade de pessoas:" href="https://wa.me/5535984021792" target="_blank" rel="noopener">Consultar tortas no WhatsApp</a>
+          </div>
+          <div class="sabores-listas">
+            <p class="sabores-texto">Torta de frango — a mais conhecida da Via Sabor — e outras tortas salgadas sob encomenda, para o dia a dia ou para receber a família. Tamanhos e disponibilidade combinados no WhatsApp.</p>
+          </div>
+        </article>
+      </div>
     </div>
   </section>
 
-  <section id="como-encomendar" class="encomenda" aria-labelledby="encomenda-titulo">
-    <div data-revelar>
-      <h2 id="encomenda-titulo">Como fazer sua encomenda pelo <em>WhatsApp</em></h2>
+  <section id="como-encomendar" class="secao encomenda" aria-labelledby="encomenda-titulo">
+    <div class="secao-cabeca">
+      <h2 id="encomenda-titulo">Como fazer sua encomenda pelo WhatsApp</h2>
       <p>Os pedidos são combinados somente pelo WhatsApp, direto com a confeitaria.</p>
-      <ol class="passos">
-        <li><strong>Escolha pelas fotos ou pelo cardápio</strong><span>Veja os sabores de bolos, doces, salgados e tortas. Se gostar de alguma foto, toque nela e clique em “Pedir algo parecido”.</span></li>
-        <li><strong>Conte a data e para quantas pessoas é</strong><span>Informe o dia do pedido e quantas pessoas vão participar — ou a quantidade de itens. Se tiver dúvida do quanto pedir, nós ajudamos você a calcular.</span></li>
-        <li><strong>Confirme os detalhes com a gente</strong><span>Na conversa, combinamos sabores, valores, prazo e pagamento. O pedido só fica confirmado depois da nossa resposta.</span></li>
-      </ol>
-      <a class="botao botao-grande" data-whatsapp data-msg="Olá, vi o site da Confeitaria Via Sabor e gostaria de fazer uma encomenda.&#10;Produto:&#10;Data:&#10;Quantidade (pessoas ou unidades):" href="https://wa.me/5535984021792" target="_blank" rel="noopener">Iniciar encomenda pelo WhatsApp</a>
+    </div>
+    <ol class="passos">
+      <li><strong>Escolha pelas fotos ou pelo cardápio</strong><span>Veja os sabores de bolos, doces, salgados e tortas. Se gostar de alguma foto, toque nela e clique em “Pedir algo parecido”.</span></li>
+      <li><strong>Conte a data e para quantas pessoas é</strong><span>Informe o dia do pedido e quantas pessoas vão participar — ou a quantidade de itens. Se tiver dúvida do quanto pedir, nós ajudamos você a calcular.</span></li>
+      <li><strong>Confirme os detalhes com a gente</strong><span>Na conversa, combinamos sabores, valores, prazo e pagamento. O pedido só fica confirmado depois da nossa resposta.</span></li>
+    </ol>
+    <div class="encomenda-cta">
+      <a class="botao botao-escuro botao-grande" data-whatsapp data-msg="Olá, vi o site da Confeitaria Via Sabor e gostaria de fazer uma encomenda.&#10;Produto:&#10;Data:&#10;Quantidade (pessoas ou unidades):" href="https://wa.me/5535984021792" target="_blank" rel="noopener"><svg class="icone" aria-hidden="true"><use href="#i-conversa"/></svg>Iniciar encomenda pelo WhatsApp</a>
       <p class="encomenda-dica">A mensagem já abre com os campos produto, data e quantidade para você preencher.</p>
     </div>
   </section>
 
   <section id="celebracoes" class="secao celebracoes" aria-labelledby="celebracoes-titulo">
-    <div class="secao-cabeca" data-revelar>
-      <div>
-        <h2 id="celebracoes-titulo">Da nossa cozinha para a mesa de famílias de <em>Alpinópolis</em></h2>
-      </div>
+    <div class="secao-cabeca">
+      <h2 id="celebracoes-titulo">Da nossa cozinha para a mesa de famílias de Alpinópolis</h2>
       <p>Bolos e docinhos da Via Sabor em comemorações reais de clientes da cidade, de aniversários de 26 a 80 anos.</p>
     </div>
     <ul class="mosaico" data-cat="celebracoes"></ul>
   </section>
 
-  <section id="videos" class="secao videos" aria-labelledby="videos-titulo">
-    <div class="secao-cabeca">
-      <div>
-        <h2 id="videos-titulo">Veja de perto como chega <em>o seu pedido</em></h2>
+  <section id="videos" class="videos" aria-labelledby="videos-titulo">
+    <div class="videos-miolo">
+      <div class="videos-texto">
+        <h2 id="videos-titulo">Veja de perto como chega o seu pedido</h2>
+        <p>Vídeos do nosso Instagram. Eles só carregam quando você toca para assistir.</p>
       </div>
+      <ul class="videos-lista">
+        <li><figure>
+          <video controls preload="none" playsinline muted loop poster="videos/C-a3qfChN_P.webp" width="720" height="1280" aria-label="Salgados saindo na caixa da Via Sabor"><source src="videos/C-a3qfChN_P.mp4" type="video/mp4"></video>
+          <figcaption>Salgados saindo na caixa da Via Sabor</figcaption>
+        </figure></li>
+        <li><figure>
+          <video controls preload="none" playsinline muted loop poster="videos/C-a3mQBhx_i.webp" width="720" height="1280" aria-label="Docinhos em forminhas"><source src="videos/C-a3mQBhx_i.mp4" type="video/mp4"></video>
+          <figcaption>Docinhos em forminhas</figcaption>
+        </figure></li>
+        <li><figure>
+          <video controls preload="none" playsinline muted loop poster="videos/C-a2mpNvbC1.webp" width="720" height="1280" aria-label="Bolo de rosas em chantilly"><source src="videos/C-a2mpNvbC1.mp4" type="video/mp4"></video>
+          <figcaption>Bolo de rosas em chantilly</figcaption>
+        </figure></li>
+      </ul>
     </div>
-    <ul class="videos-lista">
-      <li><figure>
-        <video controls preload="none" playsinline muted loop poster="videos/C-a3qfChN_P.webp" width="720" height="1280" aria-label="Salgados saindo na caixa da Via Sabor"><source src="videos/C-a3qfChN_P.mp4" type="video/mp4"></video>
-        <figcaption>Salgados saindo na caixa da Via Sabor</figcaption>
-      </figure></li>
-      <li><figure>
-        <video controls preload="none" playsinline muted loop poster="videos/C-a3mQBhx_i.webp" width="720" height="1280" aria-label="Docinhos em forminhas"><source src="videos/C-a3mQBhx_i.mp4" type="video/mp4"></video>
-        <figcaption>Docinhos em forminhas</figcaption>
-      </figure></li>
-      <li><figure>
-        <video controls preload="none" playsinline muted loop poster="videos/C-a2mpNvbC1.webp" width="720" height="1280" aria-label="Bolo de rosas em chantilly"><source src="videos/C-a2mpNvbC1.mp4" type="video/mp4"></video>
-        <figcaption>Bolo de rosas em chantilly</figcaption>
-      </figure></li>
-    </ul>
   </section>
 
   <section id="duvidas" class="secao duvidas" aria-labelledby="duvidas-titulo">
-    <div class="secao-cabeca" data-revelar>
-      <div>
-        <h2 id="duvidas-titulo">Dúvidas comuns <em>antes de pedir</em></h2>
+    <div class="duvidas-lado">
+      <h2 id="duvidas-titulo">Dúvidas comuns antes de pedir</h2>
+      <div class="duvidas-ajuda">
+        <p>Não achou sua resposta? Pergunte direto para a confeitaria.</p>
+        <a class="botao botao-contorno-escuro" data-whatsapp data-msg="Olá, vi o site da Confeitaria Via Sabor e tenho uma dúvida." href="https://wa.me/5535984021792" target="_blank" rel="noopener">Perguntar no WhatsApp</a>
       </div>
     </div>
+    <!-- O FAQPage do <head> repete palavra por palavra estas perguntas e respostas: mudou aqui, mude lá. -->
     <div class="duvidas-lista">
       <details>
         <summary><h3>Como faço uma encomenda?</h3></summary>
@@ -371,16 +476,18 @@
   </section>
 
   <section id="sobre" class="historia" aria-labelledby="sobre-titulo">
-    <div class="historia-foto" data-revelar>
+    <div class="historia-foto">
       <!-- Atenção: a arte impressa na caixa desta foto mostra o número antigo 181; o endereço atual é 255.
            Trocar por uma foto com a caixa nova quando houver. -->
-      <img src="assets/img/salgados-minipizzas-900.webp"
-           srcset="assets/img/salgados-minipizzas-480.webp 480w, assets/img/salgados-minipizzas-900.webp 900w"
-           sizes="(min-width: 900px) 40vw, 90vw" width="900" height="1600" loading="lazy"
-           alt="Minipizzas em bandejas na frente da caixa da Confeitaria Via Sabor">
+      <div class="historia-img">
+        <img src="assets/img/salgados-minipizzas-900.webp"
+             srcset="assets/img/salgados-minipizzas-480.webp 480w, assets/img/salgados-minipizzas-900.webp 900w"
+             sizes="(min-width: 861px) 38vw, 90vw" width="900" height="1600" loading="lazy"
+             alt="Minipizzas em bandejas na frente da caixa da Confeitaria Via Sabor">
+      </div>
     </div>
-    <div class="historia-texto" data-revelar>
-      <h2 id="sobre-titulo">Confeitaria local, no Centro de <em>Alpinópolis</em></h2>
+    <div class="historia-texto">
+      <h2 id="sobre-titulo">Confeitaria local, no Centro de Alpinópolis</h2>
       <p>A Confeitaria Via Sabor prepara bolos decorados, doces, bombons, salgados e tortas sob encomenda em Alpinópolis–MG. Seja para montar a mesa completa de um aniversário ou para levar a nossa conhecida torta de frango para casa, cada pedido é combinado direto com você pelo WhatsApp e feito aqui na nossa cozinha.</p>
       <ul class="cardapio">
         <li><span>Bolos decorados</span><small>sob encomenda</small></li>
@@ -389,14 +496,14 @@
         <li><span>Tortas</span><small>como a de frango</small></li>
         <li><span>Ovos de Páscoa</span><small>de colher e tradicionais, na Páscoa</small></li>
       </ul>
-      <a class="botao botao-escuro" data-whatsapp href="https://wa.me/5535984021792" target="_blank" rel="noopener">Falar com a confeitaria no WhatsApp</a>
+      <a class="botao botao-escuro" data-whatsapp href="https://wa.me/5535984021792" target="_blank" rel="noopener"><svg class="icone" aria-hidden="true"><use href="#i-conversa"/></svg>Falar com a confeitaria no WhatsApp</a>
     </div>
   </section>
 
   <section id="pascoa" class="pascoa" aria-labelledby="pascoa-titulo">
     <div class="pascoa-cartao">
-      <div class="pascoa-texto" data-revelar>
-        <h2 id="pascoa-titulo">Na época da Páscoa, também fazemos ovos de colher e <em>tradicionais</em></h2>
+      <div class="pascoa-texto">
+        <h2 id="pascoa-titulo">Na época da Páscoa, também fazemos ovos de colher e tradicionais</h2>
         <p>Alguns ovos que a confeitaria já preparou em anos anteriores.</p>
         <p class="pascoa-aviso" data-pascoa></p>
         <a class="botao" data-whatsapp href="https://wa.me/5535984021792" target="_blank" rel="noopener" data-msg="Olá, vi o site da Confeitaria Via Sabor e gostaria de saber sobre os ovos de Páscoa.">Consultar disponibilidade</a>
@@ -407,49 +514,69 @@
 
   <section id="contato" class="secao contato" aria-labelledby="contato-titulo">
     <div class="secao-cabeca">
-      <div>
-        <h2 id="contato-titulo">Onde estamos e como falar <em>com a gente</em></h2>
-      </div>
+      <h2 id="contato-titulo">Onde estamos e como falar com a gente</h2>
       <p>Encomendas são feitas somente pelo WhatsApp. Para dúvidas rápidas ou localização, confira nossos canais abaixo.</p>
     </div>
-    <ul class="canais">
-      <!-- NAP fixo no HTML (não depende de JS) para Google, IAs e prévias de link. Igual ao rodapé e ao JSON-LD. -->
-      <li class="canal-destaque">
+    <!-- NAP fixo no HTML (não depende de JS) para Google, IAs e prévias de link. Igual ao rodapé e ao JSON-LD. -->
+    <div class="contato-grade">
+      <div class="canal-destaque">
         <span class="canal-rotulo">WhatsApp (encomendas)</span>
-        <a href="https://wa.me/5535984021792" target="_blank" rel="noopener">(35) 98402-1792</a>
-      </li>
-      <li>
-        <span class="canal-rotulo">Telefone fixo</span>
-        <a href="tel:+553535232501">(35) 3523-2501</a>
-      </li>
-      <li>
-        <span class="canal-rotulo">Instagram</span>
-        <a href="https://www.instagram.com/confeitariaviasaboralp/" target="_blank" rel="noopener">@confeitariaviasaboralp</a>
-      </li>
-      <li>
-        <span class="canal-rotulo">Horário de funcionamento</span>
-        <span>Seg a sex, 8h às 18h30<br>Sáb, 8h às 17h30<br>Dom, fechado</span>
-      </li>
-      <li>
-        <span class="canal-rotulo">Endereço</span>
-        <span>Rua Major João Gonçalves, 255, Centro, Alpinópolis (MG), <span style="white-space:nowrap">CEP 37940-000</span></span>
-        <a href="https://www.google.com/maps/search/?api=1&amp;query=Confeitaria%20Via%20Sabor%2C%20Rua%20Major%20Jo%C3%A3o%20Gon%C3%A7alves%2C%20255%2C%20Alpin%C3%B3polis%20-%20MG" target="_blank" rel="noopener">Como chegar</a>
-      </li>
-    </ul>
+        <a class="canal-numero" href="https://wa.me/5535984021792" target="_blank" rel="noopener">(35) 98402-1792</a>
+        <p>Mande a foto ou o sabor que você quer, a data e para quantas pessoas é.</p>
+        <a class="botao" data-whatsapp href="https://wa.me/5535984021792" target="_blank" rel="noopener"><svg class="icone" aria-hidden="true"><use href="#i-conversa"/></svg>Abrir conversa no WhatsApp</a>
+      </div>
+      <ul class="canais">
+        <li>
+          <span class="canal-rotulo">Endereço</span>
+          <span>Rua Major João Gonçalves, 255, Centro, Alpinópolis (MG), <span style="white-space:nowrap">CEP 37940-000</span></span>
+          <a href="https://www.google.com/maps/search/?api=1&amp;query=Confeitaria%20Via%20Sabor%2C%20Rua%20Major%20Jo%C3%A3o%20Gon%C3%A7alves%2C%20255%2C%20Alpin%C3%B3polis%20-%20MG" target="_blank" rel="noopener">Como chegar</a>
+        </li>
+        <li>
+          <span class="canal-rotulo">Horário de funcionamento</span>
+          <span>Seg a sex, 8h às 18h30<br>Sáb, 8h às 17h30<br>Dom, fechado</span>
+        </li>
+        <li>
+          <span class="canal-rotulo">Telefone fixo</span>
+          <a href="tel:+553535232501">(35) 3523-2501</a>
+        </li>
+        <li>
+          <span class="canal-rotulo">Instagram</span>
+          <a href="https://www.instagram.com/confeitariaviasaboralp/" target="_blank" rel="noopener">@confeitariaviasaboralp</a>
+        </li>
+      </ul>
+    </div>
   </section>
 </main>
 
 <footer class="rodape">
-  <img class="rodape-logo" src="assets/logo-dourado-320.webp" width="320" height="150" alt="Confeitaria Via Sabor" loading="lazy">
-  <p>Rua Major João Gonçalves, 255, Centro<br>Alpinópolis (MG) · CEP 37940-000<br>Encomendas somente pelo WhatsApp: <a data-whatsapp href="https://wa.me/5535984021792" target="_blank" rel="noopener">(35) 98402-1792</a></p>
-  <nav aria-label="Rodapé">
-    <a href="#produtos">Fotos</a>
-    <a href="#cardapio">Cardápio</a>
-    <a href="#como-encomendar">Como encomendar</a>
-    <a href="#duvidas">Dúvidas</a>
-    <a href="https://www.instagram.com/confeitariaviasaboralp/" target="_blank" rel="noopener">Instagram</a>
-  </nav>
+  <div class="rodape-grade">
+    <div class="rodape-marca">
+      <img class="rodape-logo" src="assets/logo-dourado-320.webp" width="320" height="150" alt="Confeitaria Via Sabor" loading="lazy">
+      <p>Bolos, doces, salgados e tortas sob encomenda no Centro de Alpinópolis (MG).</p>
+    </div>
+    <div>
+      <p class="rodape-titulo">Endereço</p>
+      <p>Rua Major João Gonçalves, 255, Centro<br>Alpinópolis (MG) · CEP 37940-000</p>
+    </div>
+    <div>
+      <p class="rodape-titulo">Encomendas</p>
+      <p>Somente pelo WhatsApp: <a data-whatsapp href="https://wa.me/5535984021792" target="_blank" rel="noopener">(35) 98402-1792</a></p>
+      <p>Seg a sex, 8h às 18h30<br>Sáb, 8h às 17h30</p>
+    </div>
+    <nav aria-label="Rodapé">
+      <p class="rodape-titulo">No site</p>
+      <a href="#produtos">Fotos</a>
+      <a href="#cardapio">Cardápio</a>
+      <a href="#como-encomendar">Como encomendar</a>
+      <a href="#duvidas">Dúvidas</a>
+      <a href="https://www.instagram.com/confeitariaviasaboralp/" target="_blank" rel="noopener">Instagram</a>
+    </nav>
+  </div>
+  <p class="rodape-assinatura" aria-hidden="true">Via Sabor</p>
 </footer>
+
+<!-- Botão flutuante (celular): aparece depois do topo e balança de vez em quando, até a pessoa interagir. -->
+<a class="whats-flutuante" data-whatsapp data-msg="Olá, vi o site da Confeitaria Via Sabor e gostaria de fazer uma encomenda.&#10;Produto:&#10;Data:&#10;Quantidade (pessoas ou unidades):" href="https://wa.me/5535984021792" target="_blank" rel="noopener" aria-label="Encomendar pelo WhatsApp"><svg class="icone" aria-hidden="true"><use href="#i-conversa"/></svg><span>Encomendar</span></a>
 
 <dialog class="ampliar" aria-label="Foto ampliada">
   <figure>
@@ -466,8 +593,8 @@
   </div>
 </dialog>
 
-<script src="config.js?v=15"></script>
-<script src="assets/fotos.js?v=15"></script>
-<script src="app.js?v=15"></script>
+<script src="config.js?v=16"></script>
+<script src="assets/fotos.js?v=16"></script>
+<script src="app.js?v=17"></script>
 </body>
 </html>

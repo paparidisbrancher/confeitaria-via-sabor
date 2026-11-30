@@ -11,10 +11,27 @@ Site estático (HTML, CSS e JS, sem build). Para ver localmente: `python -m http
   As fotos em formato de story vieram dos destaques do Instagram; as seis com nomes como
   `bolo-40-anos-chocolate`, `bolo-dourado`, `bolo-raspas-chocolate-morangos`,
   `bombons-nozes-azul` e `pave-morango` vieram das publicações de agosto de 2024 (baixadas em 01/11/2026).
-- Fontes locais: Instrument Serif (títulos) e Figtree (texto), licença OFL em `assets/fonts/`.
+- Fontes locais: Fraunces (títulos; versão "soft", pesos 400 a 800, recortada do pacote `@fontsource-variable/fraunces` 5.3.0 em `assets/fonts/fraunces-soft.woff2`) Figtree (texto) e Caveat (letra manuscrita só das anotações "é só chamar!" e "passe o mouse nas fotos"; pacote `@fontsource/caveat` 5.3.0, peso 600, recortada para o português em `assets/fonts/caveat-600.woff2`), licença OFL em `assets/fonts/`. Os arquivos da Instrument Serif ficaram na pasta, mas não são mais usados.
 - Visual: chocolateria em marrom, creme e dourado, a partir de traços gerais de sites de confeitaria e
   chocolate premiados no Awwwards (TOAK Chocolate, Cuvée Chocolate, Sonoma Bakery, Black Star Pastry,
   Bernice Bakery). Nada foi copiado: textos e fotos são da Via Sabor. Cores pedidas pelo Erick em 01/11/2026.
+- Redesenho de 28/11/2026 (mesmas cores, fotos e textos), a partir de referências enviadas pelo Erick: fotos como
+  fundo das seções (topo, cabeçalho do cardápio e "A confeitaria"), com as bordas sumindo na cor do site por
+  degradê no CSS — nenhuma foto foi editada; calda de chocolate (SVG) no fim do topo; menu em pílula; faixa
+  dourada; cardápio em abas (montadas pelo `app.js`; sem JavaScript, tudo aparece aberto); rodapé em colunas.
+  Sem moldura em arco nas fotos (o Erick não gosta). A foto `bolo-raspas-chocolate-morangos` aparece no
+  cabeçalho do cardápio e por isso sai da galeria (regra de não repetir foto).
+- Efeitos de 30/11/2026, inspirados no site da Bavet (bavet.eu), com foco em levar o cliente ao WhatsApp:
+  - Mesa de sabores (`#sabores`), no lugar dos antigos quadros de categoria: seis fotos espalhadas e inclinadas,
+    com borda branca. Passar o mouse, focar ou tocar numa foto troca o nome grande, o texto, o botão do WhatsApp
+    (mensagem pronta daquele produto, em `data-msg`) e o link "Ver fotos de…" (filtra a galeria). No computador as
+    fotos se mexem de leve com a rolagem; no celular viram uma fileira que rola para o lado. Textos dos produtos
+    tirados do cardápio. `bolo-chocolate-morangos` e `bombons-nozes-azul` aparecem na mesa e por isso saem da galeria.
+  - Anotação à mão "é só chamar!" com seta apontando para o botão do WhatsApp do topo (a seta se desenha ao abrir).
+  - Botão flutuante de WhatsApp (só até 900px): aparece fora do topo e some onde já há botão grande de WhatsApp na
+    tela (mesa, passos da encomenda, contato, rodapé). Balança ao aparecer e a cada 8 s, no máximo 4 vezes, e para
+    quando a pessoa toca em qualquer botão de WhatsApp.
+  - Quem pede menos movimento no sistema não vê balanço, seta se desenhando nem fotos se mexendo.
 - Torta de frango (`torta-frango`, galeria de Salgados): foto enviada pelo Erick em 20/11/2026, recortada e com a lata de refrigerante do fundo apagada.
 - Logo: `assets/logo-marrom-320.webp` (topo) e `assets/logo-dourado-320.webp` (rodapé), recoloridos a partir de `assets/logo-800.png`.
 
